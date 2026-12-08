@@ -1,16 +1,40 @@
-## Hi there 👋
+# Hi, I'm Mijail! 👋
 
-<!--
-**Mijail-May/Mijail-May** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 💻 Information Systems Engineering Student
 
-Here are some ideas to get you started:
+I'm an Information Systems Engineering student interested in software development, programming, and technology.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm currently focused on improving my programming skills, learning new concepts, and building a strong foundation in software development.
+
+---
+
+### 🛠️ Technologies & Tools
+
+**Languages**
+- C++
+- Python
+
+**Tools**
+- Visual Studio Code
+- Git
+- GitHub
+
+---
+
+### 📚 Currently Learning
+
+- Object-Oriented Programming (OOP)
+- Software Development
+- Programming Fundamentals
+
+---
+
+### 🎯 Goals
+
+- Improve my programming and problem-solving skills.
+- Explore different areas of software development.
+- Build projects as I continue learning.
+
+---
+
+*Always learning, always improving.* 🚀
